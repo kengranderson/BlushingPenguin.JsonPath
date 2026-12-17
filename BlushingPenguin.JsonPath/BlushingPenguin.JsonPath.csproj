@@ -7,7 +7,7 @@
       <Description>Extension methods for BlushingPenguin.JsonPath that implement jsonpath. The code is a port of the jsonpath engine in Newtonsoft.Json.
 
 Target Framework downgraded to NetStandard 2.0 to retain compatibility with .Net Framework by Ken Granderson.</Description>
-      <Copyright>Copyright © James Newton-King 2008, Mark Weaver 2020</Copyright>
+      <Copyright>Copyright © James Newton-King 2026, Mark Weaver 2026</Copyright>
       <PackageLicenseExpression>MIT</PackageLicenseExpression>
       <PackageTags>jsonpath, json, System.Text.Json, JsonDocument</PackageTags>
       <RepositoryUrl>https://github.com/blushingpenguin/BlushingPenguin.JsonPath</RepositoryUrl>
